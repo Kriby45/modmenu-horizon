@@ -3,7 +3,7 @@
 A native Horizon port of [Mod Menu](https://modrinth.com/mod/modmenu) 21.0.3 (MIT), with Mod Menu's layout
 in the colours of the Horizon launcher. It is not made or supported by the Mod Menu team.
 
-Install: put `modmenu.hmod` in `horizon-native-mods`, turn it on in the launcher, press
+Install: put the `.hmod` file in `horizon-native-mods`, turn it on in the launcher, press
 **Compile**, start the game.
 
 Other mods can use these `[properties]` in their `horizon-mod.toml`:

@@ -1,4 +1,5 @@
-id = "modmenu"
+id = "modmenu_unofficial"
+namespaces = ["modmenu"]
 name = "Mod Menu - (Unofficial)"
 version = "1.0.0"
 description = "Unofficial Horizon port of Mod Menu: a searchable list of your mods, their details, links, updates and settings, in the colours of the Horizon launcher."
