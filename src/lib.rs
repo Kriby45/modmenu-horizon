@@ -23,7 +23,7 @@ use std::path::{Path, PathBuf};
 use std::sync::{LazyLock, Mutex, MutexGuard, PoisonError};
 
 /// The mod's id in `horizon-mod.toml`.
-pub const ID: &str = "modmenu";
+pub const ID: &str = "modmenu_unofficial";
 const OPEN_KEY: &str = "open_menu";
 
 #[derive(Default)]
