@@ -1,0 +1,1906 @@
+{
+  "schema": 1,
+  "made_for": "0342a42bd8279d6d5ba4b06ef6f3271b797f5667",
+  "entries": [
+    {
+      "id": "assoc:item::item_stack::Component::Value",
+      "hash": "454510966cf2edbabcb72887ec88f986"
+    },
+    {
+      "id": "capability:registries",
+      "hash": "2d511d9adee14cb3f84921d93b664c15"
+    },
+    {
+      "id": "fn:java_math::log",
+      "hash": "8b76b8fca1aefd214bfaf272dae43751"
+    },
+    {
+      "id": "fn:java_math::round",
+      "hash": "e63db9a6f624ff2bbb84845b717b3f4c"
+    },
+    {
+      "id": "fn:strict_math::log",
+      "hash": "8b76b8fca1aefd214bfaf272dae43751"
+    },
+    {
+      "id": "game:fn:horizon_client::game::hud::Game::hud_layers_into",
+      "hash": "3c60546b9d1c60094db3a261d945123063472fdcc2cdf8b6faae4a06c9791685"
+    },
+    {
+      "id": "game:fn:horizon_client::game::native_hooks::Game::run_screen_init_post",
+      "hash": "e2b1826c43769b7f9f11f2c57293137a040fe1bfb0730d769fb56ad8b26bef32"
+    },
+    {
+      "id": "game:fn:horizon_client::game::options::Game::limit_frame",
+      "hash": "dcef2592e875c6dcf56404b6b41d799afa4420e88c8f133be4ded4df226e5c91"
+    },
+    {
+      "id": "game:fn:horizon_client::game::packs::Game::drop_pack_file",
+      "hash": "4d382d03582f43ccfddb4daee689b4f7ba83ec46479f4fc09a98980b733a04f9"
+    },
+    {
+      "id": "handle:ClientModifiers::control",
+      "hash": "9a7396e5e045593c7d9ae2ee62d70c33"
+    },
+    {
+      "id": "handle:ClientModifiers::new",
+      "hash": "4330982ee65a1c931737ae719065b8d1"
+    },
+    {
+      "id": "handle:ClientModifiers::shift",
+      "hash": "94662d060f7dc27e33d40d55c449165e"
+    },
+    {
+      "id": "handle:Corner::label",
+      "hash": "f1861120e4d8c68f422bb9a42afb18c8"
+    },
+    {
+      "id": "handle:Corner::left",
+      "hash": "7b12f8f2c17c737d324f0ae39fad64ab"
+    },
+    {
+      "id": "handle:Corner::name",
+      "hash": "55d76380f3b030a729882abb009e602e"
+    },
+    {
+      "id": "handle:Corner::top",
+      "hash": "f2a93bff1b42f94ba3b10eecb05ddbe0"
+    },
+    {
+      "id": "handle:Identifier::parse",
+      "hash": "f6847573940392b21cfa1b45b4b7ebaf"
+    },
+    {
+      "id": "handle:Identifier::path",
+      "hash": "2fa178a7c023badbc9750a9666f46055"
+    },
+    {
+      "id": "handle:Item::new",
+      "hash": "de0484764c6428ceebb240587e9a259e"
+    },
+    {
+      "id": "handle:ItemKey::id",
+      "hash": "243ae413f163c597d8f150188027b933"
+    },
+    {
+      "id": "handle:KeyRegistration::category",
+      "hash": "449c5694506d051849a8c883fcd11f6e"
+    },
+    {
+      "id": "handle:KeyRegistration::context",
+      "hash": "fafbb2b613e84bdd8cf4843406685e46"
+    },
+    {
+      "id": "handle:KeyRegistration::label",
+      "hash": "a40c2025a3c5c27d54cab897c01f82fe"
+    },
+    {
+      "id": "handle:KeyRegistration::modifiers",
+      "hash": "b0de8eec4b3238241460b3901a7f7723"
+    },
+    {
+      "id": "handle:KeyRegistration::new",
+      "hash": "eb8dd00ea8ec628bd31ed7074aa1f58c"
+    },
+    {
+      "id": "handle:LoadedMods::get",
+      "hash": "247146e61badcb22b9bce852c3163dca"
+    },
+    {
+      "id": "handle:LoadedMods::ids",
+      "hash": "ffb6385b0f6c2e8bc52800c1bdca6ede"
+    },
+    {
+      "id": "handle:LoadedMods::iter",
+      "hash": "8d398201c02c4a573129366189aa9d17"
+    },
+    {
+      "id": "handle:MenuRef::click",
+      "hash": "159b69d6e1245c10b1347078b6d26326"
+    },
+    {
+      "id": "handle:MenuRef::kind",
+      "hash": "7056908ccefecdffb8f87b2eade9bb0d"
+    },
+    {
+      "id": "handle:PackageDependency::id",
+      "hash": "35caa171f17990e38a2b1596f8993490"
+    },
+    {
+      "id": "handle:PackageDependency::kind",
+      "hash": "38cfc862ca398ec9e8def1f69a271ae3"
+    },
+    {
+      "id": "handle:PackageDependency::new",
+      "hash": "b9ab59309e5450b91a2f23ba6d758ae9"
+    },
+    {
+      "id": "handle:PackageDependency::side",
+      "hash": "24a719cf18e83e477f299bdc138e71e2"
+    },
+    {
+      "id": "handle:PackageDependency::url",
+      "hash": "1149564b0b52ef0a933250075a39ebe9"
+    },
+    {
+      "id": "handle:PackageDependency::version",
+      "hash": "c34a4faff176bfb6215e6db10cf7fe24"
+    },
+    {
+      "id": "handle:PackageInfo::authors",
+      "hash": "39ec88641fbb8191ba3e3698bac2a3b7"
+    },
+    {
+      "id": "handle:PackageInfo::dependencies",
+      "hash": "fcbc6ab83cecd9899b9ae17f4ffd598a"
+    },
+    {
+      "id": "handle:PackageInfo::description",
+      "hash": "afa8667c8be49cc24ed7144d0f402161"
+    },
+    {
+      "id": "handle:PackageInfo::homepage",
+      "hash": "46875a7db2f6c4126403ac7bef3ce035"
+    },
+    {
+      "id": "handle:PackageInfo::id",
+      "hash": "2dd6b565e669281e337dc6181b9452b7"
+    },
+    {
+      "id": "handle:PackageInfo::issues",
+      "hash": "7928fb340b7f9bc87d39ef358c7e346b"
+    },
+    {
+      "id": "handle:PackageInfo::kind",
+      "hash": "9b176aaa14878c73545f17c5a0d43bb4"
+    },
+    {
+      "id": "handle:PackageInfo::license",
+      "hash": "715908fe542619158a7be1ee029d6418"
+    },
+    {
+      "id": "handle:PackageInfo::name",
+      "hash": "05c9c02a875f1fe376f5bc6619d7d952"
+    },
+    {
+      "id": "handle:PackageInfo::new",
+      "hash": "645e53ac4bd111e3c873fa2286a5a0d4"
+    },
+    {
+      "id": "handle:PackageInfo::property",
+      "hash": "fd3826a2eb646c6d37d7dd40123d8229"
+    },
+    {
+      "id": "handle:PackageInfo::side",
+      "hash": "80e0223f03cfa2718652daba01f357aa"
+    },
+    {
+      "id": "handle:PackageInfo::version",
+      "hash": "8e732fb63b28e261540861130d5c3f15"
+    },
+    {
+      "id": "handle:PlayerRef::hidden",
+      "hash": "094c6a9b8d6cc27caef11a34fb0930bd"
+    },
+    {
+      "id": "handle:PlayerRef::name",
+      "hash": "73d71aebdf3cf52d186208e5527c483b"
+    },
+    {
+      "id": "handle:PlayerRef::title",
+      "hash": "a2083c386bf621cefa44d3910670f35b"
+    },
+    {
+      "id": "handle:RecipeBookTypeKey::as_str",
+      "hash": "c5ec2b43a4f2be4040d8e5c6317f1c4b"
+    },
+    {
+      "id": "handle:RegistrationContext::mods",
+      "hash": "0018ba4837ba9b393717669f74913057"
+    },
+    {
+      "id": "handle:RegistrationContext::setting",
+      "hash": "987f844917f992966a371eea82546e7b"
+    },
+    {
+      "id": "handle:RegistrationContext::warn",
+      "hash": "783d3527cba9064e9b4524e4fb5e67ac"
+    },
+    {
+      "id": "handle:SettingSpec::choice",
+      "hash": "81466e2b305cd0c8059ea2c6d1a46dde"
+    },
+    {
+      "id": "handle:SettingSpec::read",
+      "hash": "04109ac08f69e0ba8bda5cd33082aa5c"
+    },
+    {
+      "id": "handle:SettingSpec::toggle",
+      "hash": "4c8c8a4e01aa1427da9214f6a8a508ae"
+    },
+    {
+      "id": "handle:SettingSpec::tooltip",
+      "hash": "a4fb9432831d9e71cf9c8f8530b984b8"
+    },
+    {
+      "id": "handle:Tag::get",
+      "hash": "5958dbb7983d487db910843aaccdc62e"
+    },
+    {
+      "id": "handle:Tag::get_mut",
+      "hash": "aa3fedae3ed5b86fbc108b77c661cdcf"
+    },
+    {
+      "id": "handle:Tag::id",
+      "hash": "0b402448a1e313ac2e52b2bcad8d7915"
+    },
+    {
+      "id": "handle:TextEdit::key",
+      "hash": "4a7bb129d29c8d139e3acbf0b32413ac"
+    },
+    {
+      "id": "handle:TextEdit::new",
+      "hash": "64b65eb7bbd7f91f8e6bb33bdb128d30"
+    },
+    {
+      "id": "handle:TextEdit::selected",
+      "hash": "1243c3bd7100795ce0c881b24cf90c12"
+    },
+    {
+      "id": "handle:client::widgets::Button::new",
+      "hash": "e4fe31e00988abbbf1edf3b66a400f44"
+    },
+    {
+      "id": "handle:client::widgets::ButtonSprites::new",
+      "hash": "43b974de2865cfcd8c816a165b9cb32b"
+    },
+    {
+      "id": "handle:item::item_stack::ItemStack::count",
+      "hash": "44a5eeef4eb43254daba1f039a9538ef"
+    },
+    {
+      "id": "handle:item::item_stack::ItemStack::get",
+      "hash": "536fcedec24fe86411ac41887cbf61a9"
+    },
+    {
+      "id": "handle:item::item_stack::ItemStack::new",
+      "hash": "c1d95a503dc9868b8968bdc15c843e44"
+    },
+    {
+      "id": "handle:item::item_stack::ItemStack::remove",
+      "hash": "571b95c5174eb19f46c96e91ac20dccd"
+    },
+    {
+      "id": "handle:item::item_stack::ItemStack::set",
+      "hash": "453f3a19f7d3937448011acf483a6e07"
+    },
+    {
+      "id": "handle:item::item_stack::ItemStack::shrink",
+      "hash": "7e07f2a4d0002ed17956eee9218eafc9"
+    },
+    {
+      "id": "handle:item::item_stack::ItemStack::split",
+      "hash": "6700926d55b11458b2b0ff6b0692da0e"
+    },
+    {
+      "id": "handle:runtime::ModEntry::new",
+      "hash": "b491ed94bec074831ae3d74a0bbd55b1"
+    },
+    {
+      "id": "handle:text::Text::literal",
+      "hash": "26eb44d34cb91b45bb38c28c68f9adfe"
+    },
+    {
+      "id": "handle:text::Text::new",
+      "hash": "cfec9783240b723d6dcff395c39e5004"
+    },
+    {
+      "id": "handle:text::Text::plain",
+      "hash": "45d54a73343ee9769940cf72e70a377d"
+    },
+    {
+      "id": "handle:text::Text::translate",
+      "hash": "00c587ab711b7add809c50400f0a10c2"
+    },
+    {
+      "id": "hook:client_tick_post",
+      "hash": "91386c85ed06508573fb62156767fa75"
+    },
+    {
+      "id": "hook:screen",
+      "hash": "6449dc52bca747a47a1b315fa2445be5"
+    },
+    {
+      "id": "hook:screen_char_typed_pre",
+      "hash": "b4fe1dfcd555df503198ca6a14e24014"
+    },
+    {
+      "id": "hook:screen_char_typed_pre.c",
+      "hash": "cd00c96bca0403e8f6a6403a3c668b89"
+    },
+    {
+      "id": "hook:screen_char_typed_pre.field",
+      "hash": "9b386cb1ca4d2df2dc073907a2f5b348"
+    },
+    {
+      "id": "hook:screen_char_typed_pre.modifiers",
+      "hash": "bcadb9a4609d9c904a2ba8e90b75f3d0"
+    },
+    {
+      "id": "hook:screen_char_typed_pre.screen",
+      "hash": "da23226d3d1e16299ed617f81482a1b5"
+    },
+    {
+      "id": "hook:screen_key_pressed_pre",
+      "hash": "b4fe1dfcd555df503198ca6a14e24014"
+    },
+    {
+      "id": "hook:screen_key_pressed_pre.key",
+      "hash": "246dd072a6a06acf29e2e21b3b99a242"
+    },
+    {
+      "id": "hook:screen_key_pressed_pre.modifiers",
+      "hash": "9097ae2e1c86092588d78d20ef18ac6b"
+    },
+    {
+      "id": "hook:screen_key_pressed_pre.repeat",
+      "hash": "1051f4261b5d74b4abd2a8ca597f6cf2"
+    },
+    {
+      "id": "hook:screen_key_pressed_pre.screen",
+      "hash": "45225311abf996de3c9732804ce1a566"
+    },
+    {
+      "id": "hook:screen_mouse_button_pressed_pre",
+      "hash": "b4fe1dfcd555df503198ca6a14e24014"
+    },
+    {
+      "id": "hook:screen_mouse_button_pressed_pre.button",
+      "hash": "3f63799f79fc9b4070970aae2dafff93"
+    },
+    {
+      "id": "hook:screen_mouse_button_pressed_pre.modifiers",
+      "hash": "eb312975f15581ff0c15cdd113a92115"
+    },
+    {
+      "id": "hook:screen_mouse_button_pressed_pre.screen",
+      "hash": "2926d53dd313b9889e88ec84ed2ad6c3"
+    },
+    {
+      "id": "hook:screen_mouse_button_released_pre",
+      "hash": "b4fe1dfcd555df503198ca6a14e24014"
+    },
+    {
+      "id": "hook:screen_mouse_button_released_pre.button",
+      "hash": "f1b5458d073192f57ffb84267d4cf20b"
+    },
+    {
+      "id": "hook:screen_mouse_button_released_pre.modifiers",
+      "hash": "2cda9608927c3b6547e69e6ec65c3014"
+    },
+    {
+      "id": "hook:screen_mouse_button_released_pre.screen",
+      "hash": "bae6e3888606c8a174fb4f31f7fd9304"
+    },
+    {
+      "id": "hook:screen_mouse_dragged_pre",
+      "hash": "b4fe1dfcd555df503198ca6a14e24014"
+    },
+    {
+      "id": "hook:screen_mouse_dragged_pre.button",
+      "hash": "cd1090086f2d11524deb8c0805dd6ce9"
+    },
+    {
+      "id": "hook:screen_mouse_dragged_pre.modifiers",
+      "hash": "efbecbd608c6629453a0d976efa1b18d"
+    },
+    {
+      "id": "hook:screen_mouse_dragged_pre.screen",
+      "hash": "bcfb03529e6704e229773a4d15cc79d7"
+    },
+    {
+      "id": "hook:screen_mouse_scrolled_pre",
+      "hash": "b4fe1dfcd555df503198ca6a14e24014"
+    },
+    {
+      "id": "hook:screen_mouse_scrolled_pre.modifiers",
+      "hash": "efd068e0dde8fb845fb01e3b5e4f091b"
+    },
+    {
+      "id": "hook:screen_mouse_scrolled_pre.screen",
+      "hash": "94624443530bd1d1d961486a01629b76"
+    },
+    {
+      "id": "hook:screen_mouse_scrolled_pre.scroll",
+      "hash": "52648ac30553a0eba303ee132f1a003c"
+    },
+    {
+      "id": "hook:screen_render_post",
+      "hash": "a8bfb96d83f7db7973ec8f2c7eaba5f7"
+    },
+    {
+      "id": "hook:screen_render_post.draw",
+      "hash": "7eda06832ee21eda312cb0777ff0619f"
+    },
+    {
+      "id": "hook:screen_render_post.screen",
+      "hash": "eccd37d9623760f11b4385af0a438559"
+    },
+    {
+      "id": "hook:screen_render_pre",
+      "hash": "b4fe1dfcd555df503198ca6a14e24014"
+    },
+    {
+      "id": "hook:screen_render_pre.draw",
+      "hash": "a5a6c8637253134863b0f55e09e579c3"
+    },
+    {
+      "id": "hook:screen_render_pre.screen",
+      "hash": "084551195c9604fe6beb266befaecf77"
+    },
+    {
+      "id": "hook:tooltip",
+      "hash": "c6190d5f762d87670179fd158d1c1cc6"
+    },
+    {
+      "id": "hook:tooltip.lines",
+      "hash": "b0d6d90064aecd209abe2021ad822299"
+    },
+    {
+      "id": "hook:zoom",
+      "hash": "eb2c1a6abd4f84b72fca4b77f8191bea"
+    },
+    {
+      "id": "macro:extension",
+      "hash": "dd5820eaf44c3c9cddcad4d85933fca4"
+    },
+    {
+      "id": "macro:horizon_mod",
+      "hash": "dd5820eaf44c3c9cddcad4d85933fca4"
+    },
+    {
+      "id": "method:DrawContext::blur_behind",
+      "hash": "71ceabdb945ce8c1afc3a4f0c6c90b8d"
+    },
+    {
+      "id": "method:DrawContext::draw_menu_background",
+      "hash": "e3599905950144ace5a42491b8c25f4a"
+    },
+    {
+      "id": "method:DrawContext::fill",
+      "hash": "7e2b03a46755bee91a9ebf593ed91a65"
+    },
+    {
+      "id": "method:DrawContext::fill_gradient",
+      "hash": "889eeb65812fab273ea58b6817207d24"
+    },
+    {
+      "id": "method:DrawContext::gui_tooltip",
+      "hash": "05fd39ab1c7ee9cd5bec23871d7d7cd1"
+    },
+    {
+      "id": "method:DrawContext::pop_clip",
+      "hash": "b81f9b6a00be6e4a82c40078b1a5f7d2"
+    },
+    {
+      "id": "method:DrawContext::push_clip",
+      "hash": "25bbefa1a2158e48d6ee40168bcb6005"
+    },
+    {
+      "id": "method:DrawContext::size",
+      "hash": "e04cf2eba9c0a78c9f0386a40620e916"
+    },
+    {
+      "id": "method:DrawContext::sprite",
+      "hash": "d4b5817c6bd2213a44fd58c9cb1273b7"
+    },
+    {
+      "id": "method:DrawContext::text",
+      "hash": "ffbae39af957eb129e4c87019c1f204d"
+    },
+    {
+      "id": "method:DrawContext::text_width",
+      "hash": "082b1d7118a900250d39e2d9782bb928"
+    },
+    {
+      "id": "method:DrawContext::translate",
+      "hash": "f9e0a4e538b1b0edf0cf67c6cb48a0a8"
+    },
+    {
+      "id": "method:DrawContext::widget_button",
+      "hash": "228ea34f7d161fca2e58a7b88a295f4e"
+    },
+    {
+      "id": "method:Hooks::client_tick_post",
+      "hash": "6bb3791912370315d5f15474760f412d"
+    },
+    {
+      "id": "method:Hooks::register",
+      "hash": "aae1d439d18717ba92291997acaaf3ec"
+    },
+    {
+      "id": "method:Hooks::screen_char_typed_pre",
+      "hash": "d99a914ce0843b0aa45be9242d4e260d"
+    },
+    {
+      "id": "method:Hooks::screen_key_pressed_pre",
+      "hash": "15fd6df6860cd19547e459877b2d657e"
+    },
+    {
+      "id": "method:Hooks::screen_mouse_button_pressed_pre",
+      "hash": "0d72cbeaf5fa7bc0e94a4fe2c74991b9"
+    },
+    {
+      "id": "method:Hooks::screen_mouse_button_released_pre",
+      "hash": "6c4f4cad67535347a4ad31f49e435dcd"
+    },
+    {
+      "id": "method:Hooks::screen_mouse_dragged_pre",
+      "hash": "422774caeac4e46a3f458ac3648ca1cd"
+    },
+    {
+      "id": "method:Hooks::screen_mouse_scrolled_pre",
+      "hash": "e5220846607f265efd00f753599c5ce9"
+    },
+    {
+      "id": "method:Hooks::screen_render_post",
+      "hash": "2f122abc49f12ad2dc620b4ff3324128"
+    },
+    {
+      "id": "method:Hooks::screen_render_pre",
+      "hash": "97ab8c66c1a5252db6dbb4a931eddf95"
+    },
+    {
+      "id": "method:Hooks::zoom",
+      "hash": "00aeceb7828316ff18a2f96dfd721478"
+    },
+    {
+      "id": "method:KeyMappingsRegistrar::register_key_mapping",
+      "hash": "cbaf361857a21bae338fb5b9ddb4dbba",
+      "reached_from": [
+        "trait:Registrar"
+      ]
+    },
+    {
+      "id": "method:SettingsRegistrar::categorize_setting",
+      "hash": "713fbb33f7ee746bd7d2ce6f488363ed",
+      "reached_from": [
+        "trait:Registrar"
+      ]
+    },
+    {
+      "id": "method:SettingsRegistrar::register_setting",
+      "hash": "8d3e54f79a1d83025acdd1683ac4a99a",
+      "reached_from": [
+        "trait:Registrar"
+      ]
+    },
+    {
+      "id": "method:item::item_stack::Component::id",
+      "hash": "132586f5592abd99fc10ba106b753ce4"
+    },
+    {
+      "id": "method:prelude::ClientInputClientHost::clipboard_text",
+      "hash": "fbd182c9171029f057ab5cd5c3b63305",
+      "reached_from": [
+        "trait:ClientHost"
+      ]
+    },
+    {
+      "id": "method:prelude::ClientInputClientHost::consume_click",
+      "hash": "14f0983306e4b7449f592966b18eca9a",
+      "reached_from": [
+        "trait:ClientHost"
+      ]
+    },
+    {
+      "id": "method:prelude::ClientInputClientHost::modifiers",
+      "hash": "e2d9e609ad0ad59d5ffa9e4c0e8c5f02",
+      "reached_from": [
+        "trait:ClientHost"
+      ]
+    },
+    {
+      "id": "method:prelude::ClientInputClientHost::set_clipboard_text",
+      "hash": "219c43a731bc8727d00175b6d2373915",
+      "reached_from": [
+        "trait:ClientHost"
+      ]
+    },
+    {
+      "id": "method:prelude::ClientTextClientHost::text_width",
+      "hash": "ec8f8c1d78319359f7175e46a9341149",
+      "reached_from": [
+        "trait:ClientHost"
+      ]
+    },
+    {
+      "id": "method:prelude::ConfigClientHost::translate",
+      "hash": "93669abf44b41d254b9b6c93b12fb16d",
+      "reached_from": [
+        "trait:ClientHost"
+      ]
+    },
+    {
+      "id": "method:prelude::ConfigHost::mods",
+      "hash": "95b9e44619ac453832c52e273dc1de9e",
+      "reached_from": [
+        "trait:ClientHost",
+        "trait:Host",
+        "trait:ServerHost"
+      ]
+    },
+    {
+      "id": "method:prelude::ConfigHost::on",
+      "hash": "9e09d30ede7791be2d4aee31f5d9a57f",
+      "reached_from": [
+        "trait:ClientHost",
+        "trait:Host",
+        "trait:ServerHost"
+      ]
+    },
+    {
+      "id": "method:prelude::ConfigHost::setting",
+      "hash": "b9c02212c91dfc7bf8273a3adb173fa5",
+      "reached_from": [
+        "trait:ClientHost",
+        "trait:Host",
+        "trait:ServerHost"
+      ]
+    },
+    {
+      "id": "method:prelude::ConfigServerHost::translate",
+      "hash": "61366fa2c5b275da55e6eb76908c4765",
+      "reached_from": [
+        "trait:ServerHost"
+      ]
+    },
+    {
+      "id": "method:prelude::MenusServerHost::menu",
+      "hash": "bf108a3cddf75ce37d3764486c788355",
+      "reached_from": [
+        "trait:ServerHost"
+      ]
+    },
+    {
+      "id": "method:prelude::PlayersHost::player",
+      "hash": "17d58c70c379efb80725f99428a4eb6d",
+      "reached_from": [
+        "trait:ClientHost",
+        "trait:Host",
+        "trait:ServerHost"
+      ]
+    },
+    {
+      "id": "method:prelude::ScreensClientHost::open_folder",
+      "hash": "d66df45853f1c93a6f8e3acadeb0a75e",
+      "reached_from": [
+        "trait:ClientHost"
+      ]
+    },
+    {
+      "id": "method:prelude::ScreensClientHost::options_page",
+      "hash": "bf13adfc5f4a90e6b4c00a35b47a5687",
+      "reached_from": [
+        "trait:ClientHost"
+      ]
+    },
+    {
+      "id": "part:menu",
+      "hash": "ffa293f3e64b4a685d6066e684cf0eeb"
+    },
+    {
+      "id": "trait:ClientHost",
+      "hash": "61a7d7c2aae004ff03e2ad1c845b864d"
+    },
+    {
+      "id": "trait:DrawContext",
+      "hash": "e2cde1a0bfba965c2c15677b5bc613cc"
+    },
+    {
+      "id": "trait:Hooks",
+      "hash": "fb4e789435e197f585d6ad8af6888d00"
+    },
+    {
+      "id": "trait:Host",
+      "hash": "e2cde1a0bfba965c2c15677b5bc613cc"
+    },
+    {
+      "id": "trait:KeyMappingsRegistrar",
+      "hash": "e2cde1a0bfba965c2c15677b5bc613cc"
+    },
+    {
+      "id": "trait:Registrar",
+      "hash": "e2cde1a0bfba965c2c15677b5bc613cc"
+    },
+    {
+      "id": "trait:ServerHost",
+      "hash": "f180869612de98e207238ace823c8407"
+    },
+    {
+      "id": "trait:SettingsRegistrar",
+      "hash": "e2cde1a0bfba965c2c15677b5bc613cc"
+    },
+    {
+      "id": "trait:item::item_stack::Component",
+      "hash": "f8ba799e9cfd0203819457c7e5fa8721"
+    },
+    {
+      "id": "trait:prelude::ClientInputClientHost",
+      "hash": "61a7d7c2aae004ff03e2ad1c845b864d"
+    },
+    {
+      "id": "trait:prelude::ClientTextClientHost",
+      "hash": "61a7d7c2aae004ff03e2ad1c845b864d"
+    },
+    {
+      "id": "trait:prelude::ConfigClientHost",
+      "hash": "61a7d7c2aae004ff03e2ad1c845b864d"
+    },
+    {
+      "id": "trait:prelude::ConfigHost",
+      "hash": "e2cde1a0bfba965c2c15677b5bc613cc"
+    },
+    {
+      "id": "trait:prelude::ConfigServerHost",
+      "hash": "f180869612de98e207238ace823c8407"
+    },
+    {
+      "id": "trait:prelude::MenusServerHost",
+      "hash": "f180869612de98e207238ace823c8407"
+    },
+    {
+      "id": "trait:prelude::PlayersHost",
+      "hash": "e2cde1a0bfba965c2c15677b5bc613cc"
+    },
+    {
+      "id": "trait:prelude::ScreensClientHost",
+      "hash": "61a7d7c2aae004ff03e2ad1c845b864d"
+    },
+    {
+      "id": "type:ArmPose",
+      "hash": "98b3469e9995fd614f5a084f4d56d0b4",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Deserialize",
+        "Eq",
+        "PartialEq",
+        "Serialize"
+      ]
+    },
+    {
+      "id": "type:ArmPose.Item",
+      "hash": "c73179f38decdb26e53b38cf7fac45be"
+    },
+    {
+      "id": "type:CategorizeSettingError",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Display",
+        "Eq",
+        "Error",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:ClientFolder",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Eq",
+        "Hash",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:ClientModifiers",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Default",
+        "Eq",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:ClientTickPostEvent",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "built": "none"
+    },
+    {
+      "id": "type:Compound",
+      "hash": "7b92e054fd7677e5806c4d4967fed482",
+      "impls": [
+        "From<&item::item_stack::Components>",
+        "TryFrom<Tag>"
+      ]
+    },
+    {
+      "id": "type:Corner",
+      "hash": "0478457302f6abc8733a54ee3dc77935",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Eq",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:CustomArmPose",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Deserialize",
+        "Eq",
+        "PartialEq",
+        "Serialize"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:DependencyKind",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Eq",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:DependencyKind.Required",
+      "hash": "2e924fd0c44ee9ca70973b7ff1669358"
+    },
+    {
+      "id": "type:DependencyOrder",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Default",
+        "Deserialize",
+        "Eq",
+        "PartialEq",
+        "Serialize"
+      ]
+    },
+    {
+      "id": "type:DependencyOrder.None",
+      "hash": "a9e5fe0132d866176a7210c87554deb8"
+    },
+    {
+      "id": "type:DragKind",
+      "hash": "4077ac73b5400dc404b10f1775712235",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Eq",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:DragKind.Clone",
+      "hash": "e23813bd5c3784be057db4e1418b8189"
+    },
+    {
+      "id": "type:GuiClipRefusal",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Eq",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:Identifier",
+      "hash": "4ea2ff897957788f427a70b5ebcd6910",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Display",
+        "Eq",
+        "Hash",
+        "JavaKey",
+        "Ord",
+        "PartialEq",
+        "PartialOrd",
+        "TryFrom<String>"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:Item",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Declaration",
+        "Default",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:Item.id",
+      "hash": "ee65e4037bd3adfb52e3593205b8f846"
+    },
+    {
+      "id": "type:Item.template",
+      "hash": "ee65e4037bd3adfb52e3593205b8f846"
+    },
+    {
+      "id": "type:ItemKey",
+      "hash": "4ea2ff897957788f427a70b5ebcd6910",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Eq",
+        "Hash",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:KeyConflictContext",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Default",
+        "Eq",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:KeyRegistration",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Debug",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:KeyRegistration.category",
+      "hash": "a7f84a8cf27d3b471313de6122f55ce9"
+    },
+    {
+      "id": "type:KeyRegistration.context",
+      "hash": "978d1c59b4a654ab4a9cc3fe2fdbf4e2"
+    },
+    {
+      "id": "type:KeyRegistration.id",
+      "hash": "a7f84a8cf27d3b471313de6122f55ce9"
+    },
+    {
+      "id": "type:KeyRegistration.key",
+      "hash": "a7f84a8cf27d3b471313de6122f55ce9"
+    },
+    {
+      "id": "type:KeyRegistration.label",
+      "hash": "a7f84a8cf27d3b471313de6122f55ce9"
+    },
+    {
+      "id": "type:KeyRegistration.modifiers",
+      "hash": "2d6c54382e73a9b920ce208004b9d038"
+    },
+    {
+      "id": "type:LoadedMods",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:MenuClick",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Eq",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:MenuClick.Clone",
+      "hash": "05ce3134fb87ca086f599bb00e82b109"
+    },
+    {
+      "id": "type:MenuClick.Drag",
+      "hash": "cfc181558ac2fd3cfb030df2032f68ad"
+    },
+    {
+      "id": "type:MenuRef",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Eq",
+        "Fields",
+        "Hash",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:MouseButton",
+      "hash": "6fbe2d8170993ab167be9b413f20e2b9",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Eq",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:PackageDependency",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Eq",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:PackageInfo",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:PackageKind",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Eq",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:PlayerRef",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Eq",
+        "Fields",
+        "Hash",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:PropertyValue",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Debug",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:PropertyValue.Boolean",
+      "hash": "299e777cbd5c583b40964f872c0e1896"
+    },
+    {
+      "id": "type:PropertyValue.String",
+      "hash": "58eb6ea0a599e87f40bc5f824fa6af31"
+    },
+    {
+      "id": "type:Rarity",
+      "hash": "28af54d00f606763f589c3af073c11ab",
+      "impls": [
+        "Clone",
+        "Debug",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:RecipeBookTypeKey",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Eq",
+        "Hash",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:RegistrationContext",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "RegistrationContextNew"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:RegistrationReadError",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Display",
+        "Eq",
+        "Error",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:Screen",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Default",
+        "From<ScreenWithSlots>",
+        "From<wire::published::Screen>",
+        "PartialEq"
+      ],
+      "built": "full",
+      "fields_hash": "a7dfd6a458d0f295144562fcc7c78cfc",
+      "fields": [
+        "width",
+        "height",
+        "slots",
+        "inventory_y",
+        "inventory_x",
+        "own_labels",
+        "own_background",
+        "recipe_book",
+        "recipe_book_toggle"
+      ],
+      "built_at": "src/mixins/frame.rs:2"
+    },
+    {
+      "id": "type:Screen.width",
+      "hash": "824d50deae9164ab2fa629f9dc446362"
+    },
+    {
+      "id": "type:ScreenCharTypedPreEvent",
+      "hash": "b85c928b116ba7e2e6348f4381fa8060",
+      "built": "none"
+    },
+    {
+      "id": "type:ScreenCharTypedPreEvent.c",
+      "hash": "7c27bba9bf2f17c03ee92991ed98ac39"
+    },
+    {
+      "id": "type:ScreenCharTypedPreEvent.field",
+      "hash": "b711fe2ff005fb3a1b4eddcb1e6f5380"
+    },
+    {
+      "id": "type:ScreenCharTypedPreEvent.modifiers",
+      "hash": "e85118d27eb1ecd6f187ab2b9c585213"
+    },
+    {
+      "id": "type:ScreenCharTypedPreEvent.screen",
+      "hash": "f9ffeeae82637a2772a016c7f0e9b132"
+    },
+    {
+      "id": "type:ScreenEvent",
+      "hash": "b85c928b116ba7e2e6348f4381fa8060",
+      "built": "none"
+    },
+    {
+      "id": "type:ScreenKeyPressedPreEvent",
+      "hash": "b85c928b116ba7e2e6348f4381fa8060",
+      "built": "none"
+    },
+    {
+      "id": "type:ScreenKeyPressedPreEvent.key",
+      "hash": "5e627ea746e7d899953f2a87892c8732"
+    },
+    {
+      "id": "type:ScreenKeyPressedPreEvent.modifiers",
+      "hash": "5e5f2cc37a87d8a1b917bf9dbdce531f"
+    },
+    {
+      "id": "type:ScreenKeyPressedPreEvent.repeat",
+      "hash": "2ac204bfe571dd5f7ead017fcac8f3a9"
+    },
+    {
+      "id": "type:ScreenKeyPressedPreEvent.screen",
+      "hash": "a96946bae3ac0740a536b9cddcc4ecf4"
+    },
+    {
+      "id": "type:ScreenMouseButtonPressedPreEvent",
+      "hash": "b85c928b116ba7e2e6348f4381fa8060",
+      "built": "none"
+    },
+    {
+      "id": "type:ScreenMouseButtonPressedPreEvent.button",
+      "hash": "d4fafb38651a176a6027a0321d80c60c"
+    },
+    {
+      "id": "type:ScreenMouseButtonPressedPreEvent.modifiers",
+      "hash": "8991869b18d6775dd6f88bd579e6d586"
+    },
+    {
+      "id": "type:ScreenMouseButtonPressedPreEvent.screen",
+      "hash": "9288fb8c1b0ee45a7aab60659b789aca"
+    },
+    {
+      "id": "type:ScreenMouseButtonReleasedPreEvent",
+      "hash": "b85c928b116ba7e2e6348f4381fa8060",
+      "built": "none"
+    },
+    {
+      "id": "type:ScreenMouseButtonReleasedPreEvent.button",
+      "hash": "24173d00e63cce208bb46add7587e642"
+    },
+    {
+      "id": "type:ScreenMouseButtonReleasedPreEvent.modifiers",
+      "hash": "68b4fbf66ab49d527309c34d661ff051"
+    },
+    {
+      "id": "type:ScreenMouseButtonReleasedPreEvent.screen",
+      "hash": "6219bf554cc981a848a03e2e917981d3"
+    },
+    {
+      "id": "type:ScreenMouseDraggedPreEvent",
+      "hash": "b85c928b116ba7e2e6348f4381fa8060",
+      "built": "none"
+    },
+    {
+      "id": "type:ScreenMouseDraggedPreEvent.button",
+      "hash": "25007b448e1cd65572cc52ba0fc3213f"
+    },
+    {
+      "id": "type:ScreenMouseDraggedPreEvent.modifiers",
+      "hash": "aea78d992c7f9d4634a3bb44de7cb476"
+    },
+    {
+      "id": "type:ScreenMouseDraggedPreEvent.screen",
+      "hash": "c38d068b5d2967a57e172934622b595c"
+    },
+    {
+      "id": "type:ScreenMouseScrolledPreEvent",
+      "hash": "b85c928b116ba7e2e6348f4381fa8060",
+      "built": "none"
+    },
+    {
+      "id": "type:ScreenMouseScrolledPreEvent.modifiers",
+      "hash": "bb7bee2c8bf4dac8c5b0e8411c5d4670"
+    },
+    {
+      "id": "type:ScreenMouseScrolledPreEvent.screen",
+      "hash": "3c1c326235b7a527264d5cbc75f8e1ee"
+    },
+    {
+      "id": "type:ScreenMouseScrolledPreEvent.scroll",
+      "hash": "5c747a7f82aac80bb8bd2bcec575fa7a"
+    },
+    {
+      "id": "type:ScreenRenderPostEvent",
+      "hash": "b85c928b116ba7e2e6348f4381fa8060",
+      "built": "none"
+    },
+    {
+      "id": "type:ScreenRenderPostEvent.draw",
+      "hash": "3b28d8db1c4d61b553912d9f7f075b6d"
+    },
+    {
+      "id": "type:ScreenRenderPostEvent.screen",
+      "hash": "2893d7f850f92a341c0011e5a835698c"
+    },
+    {
+      "id": "type:ScreenRenderPreEvent",
+      "hash": "b85c928b116ba7e2e6348f4381fa8060",
+      "built": "none"
+    },
+    {
+      "id": "type:ScreenRenderPreEvent.draw",
+      "hash": "a62c80f9c63cd7fcac5188d6ef8a7882"
+    },
+    {
+      "id": "type:ScreenRenderPreEvent.screen",
+      "hash": "09ad039f67b3109eba6c37d6090d2664"
+    },
+    {
+      "id": "type:ScreenView",
+      "hash": "b85c928b116ba7e2e6348f4381fa8060",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "From<ScreenView<'a>>"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:ScreenView.id",
+      "hash": "a5ac87e3a49b84ee488842f13c3d4ce2"
+    },
+    {
+      "id": "type:ScreenView.menu",
+      "hash": "db6144bc9799181e7ed657b743d436e5"
+    },
+    {
+      "id": "type:ScreenView.mouse",
+      "hash": "e3a06015431cbfa4d37d649c7dac7f02"
+    },
+    {
+      "id": "type:ScreenView.rect",
+      "hash": "223d4544bea567d6ec74600fafc4c3b6"
+    },
+    {
+      "id": "type:ScreenView.title",
+      "hash": "95d0b55081560c9c808f55109de6c41c"
+    },
+    {
+      "id": "type:SettingError",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Display",
+        "Eq",
+        "Error",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:SettingKind",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Debug",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:SettingKind.Choice",
+      "hash": "237d15fbc6bdf98d904f6c65b3201bb1"
+    },
+    {
+      "id": "type:SettingKind.Color",
+      "hash": "6b831a993f020abcf93d4627385b8bc9"
+    },
+    {
+      "id": "type:SettingKind.Range",
+      "hash": "7bb3e49d2c116b1a028cd76df931cd0f"
+    },
+    {
+      "id": "type:SettingKind.Toggle",
+      "hash": "72977344a2de077ceeb23974d4629f42"
+    },
+    {
+      "id": "type:SettingSpec",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Debug",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:SettingSpec.key",
+      "hash": "79e0e3129f9feeebdb208bc049a59b11"
+    },
+    {
+      "id": "type:SettingSpec.kind",
+      "hash": "7289b98540977dd82de3fb574b7d2793"
+    },
+    {
+      "id": "type:SettingSpec.label",
+      "hash": "79e0e3129f9feeebdb208bc049a59b11"
+    },
+    {
+      "id": "type:SettingSpec.tooltip",
+      "hash": "bee4ab3396b62bad25c7988f8b933cc5"
+    },
+    {
+      "id": "type:SettingValue",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:SettingValue.Choice",
+      "hash": "d4f81ab522d3a7b4fdfef53fb7fc1931"
+    },
+    {
+      "id": "type:SettingValue.Color",
+      "hash": "ca822c9958cbfb074bfb9c23fb72df93"
+    },
+    {
+      "id": "type:SettingValue.Range",
+      "hash": "2d3d389dbfd51c0b54c5591ca4852a18"
+    },
+    {
+      "id": "type:SettingValue.Toggle",
+      "hash": "35d0c7b2b1f9a295131d04ef95b8b416"
+    },
+    {
+      "id": "type:Side",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Default",
+        "Deserialize",
+        "Eq",
+        "PartialEq",
+        "Serialize"
+      ]
+    },
+    {
+      "id": "type:Side.Both",
+      "hash": "52e73843b77ecef3b9489e94b52e9b67"
+    },
+    {
+      "id": "type:Side.Client",
+      "hash": "52e73843b77ecef3b9489e94b52e9b67"
+    },
+    {
+      "id": "type:SwapWith",
+      "hash": "61e9163d5b711e20850063e6ca757fb0",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Eq",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:Tag",
+      "hash": "a85219bbc0b4f076c29ef98c621ed349",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Eq",
+        "From<&Compound>",
+        "Hash",
+        "PartialEq",
+        "TryFrom<Vec<u8>>"
+      ]
+    },
+    {
+      "id": "type:Tag.List",
+      "hash": "cad12215b67a35f4af8fad7df3bc815b"
+    },
+    {
+      "id": "type:Tag.String",
+      "hash": "76775c2b2e431054c256bc6a1f0158f1"
+    },
+    {
+      "id": "type:TextEdit",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Default",
+        "Eq",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:TextEdit.value",
+      "hash": "3745168ca3f4e5ea7809559dc121fd39"
+    },
+    {
+      "id": "type:TooltipEvent",
+      "hash": "b85c928b116ba7e2e6348f4381fa8060",
+      "built": "none"
+    },
+    {
+      "id": "type:TooltipEvent.lines",
+      "hash": "fd49d3539902acfe7ea54efb220cdfea"
+    },
+    {
+      "id": "type:Zoom",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:ZoomEvent",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "built": "none"
+    },
+    {
+      "id": "type:client::widgets::Button",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Debug",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:client::widgets::Button.label",
+      "hash": "6bfc8d1dc8fb41f50331a05ea1000f0c"
+    },
+    {
+      "id": "type:client::widgets::Button.rect",
+      "hash": "f80529ed421cd4595338f9ec27d444e7"
+    },
+    {
+      "id": "type:client::widgets::ButtonSprites",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Debug",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:client::widgets::ButtonSprites.disabled",
+      "hash": "3da07bf63c84fee29ffdde24900cb137"
+    },
+    {
+      "id": "type:client::widgets::EditKey",
+      "hash": "a5692cb271375d784df915a5e3d9f1f8",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Eq",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:item::item_stack::ItemStack",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Eq",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:item::item_stack::StackError",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Display",
+        "Eq",
+        "Error",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:item::item_stack::StackSplit",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Eq",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:runtime::Flow",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Eq",
+        "PartialEq"
+      ],
+      "paths": [
+        "Flow"
+      ]
+    },
+    {
+      "id": "type:runtime::Flow.Cancel",
+      "hash": "f488e2c444326318e38e0b73e3ee5ebb"
+    },
+    {
+      "id": "type:runtime::Flow.Continue",
+      "hash": "f488e2c444326318e38e0b73e3ee5ebb"
+    },
+    {
+      "id": "type:runtime::ModEntry",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Fields"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:runtime::Mods",
+      "hash": "b229d865ac74276653ba972bb76c87ae"
+    },
+    {
+      "id": "type:text::Text",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Default",
+        "From<CommandArgumentError>",
+        "PartialEq",
+        "TryFrom<text::TextForm>"
+      ],
+      "built": "none",
+      "paths": [
+        "Text"
+      ]
+    },
+    {
+      "id": "type:text::Text.children",
+      "hash": "12cd503e8e35ad9ad505595271c749ba"
+    },
+    {
+      "id": "type:text::Text.content",
+      "hash": "a90a0d2e4cfda7e91a550135932e425c"
+    },
+    {
+      "id": "type:text::Text.style",
+      "hash": "29b477c35cb684a710e5031fdceb3892"
+    },
+    {
+      "id": "type:text::TextClick",
+      "hash": "cc46ba3379a39866baa205212bc07b76",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Eq",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:text::TextContent",
+      "hash": "c54700d2c3268064d38b9bbe1526332d",
+      "impls": [
+        "Clone",
+        "Debug",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:text::TextFormError",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Display",
+        "Eq",
+        "Error",
+        "PartialEq",
+        "backend::NoBackend"
+      ],
+      "paths": [
+        "TextFormError"
+      ]
+    },
+    {
+      "id": "type:text::TextHover",
+      "hash": "25b53d4fc0a8b041915f2941fb539830",
+      "impls": [
+        "Clone",
+        "Debug",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:text::TextHover.Item",
+      "hash": "3e2084b81cac05edf890b70ceb3a130f"
+    },
+    {
+      "id": "type:text::TextHover.Text",
+      "hash": "215452e0eff3809f1e4a7426d025c439"
+    },
+    {
+      "id": "type:text::TextNbtSource",
+      "hash": "ef41c6562139202c23becf2eea8c33ee",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Eq",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:text::TextObject",
+      "hash": "6361f0b71c5a0ad990c9c1623094040d",
+      "impls": [
+        "Clone",
+        "Debug",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:text::TextObject.Player",
+      "hash": "17879f3425e5490271f2bcc1998f70f6"
+    },
+    {
+      "id": "type:text::TextProfile",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Default",
+        "Eq",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:text::TextProfile.id",
+      "hash": "182eaa8715eddb0fe452e4b945717576"
+    },
+    {
+      "id": "type:text::TextProfile.name",
+      "hash": "e5a7ce6b935c9587209a2db203cb120d"
+    },
+    {
+      "id": "type:text::TextProfileProperty",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Default",
+        "Eq",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:text::TextProfileProperty.name",
+      "hash": "99ba297beddebce06b75e56278f4a199"
+    },
+    {
+      "id": "type:text::TextProfileProperty.value",
+      "hash": "99ba297beddebce06b75e56278f4a199"
+    },
+    {
+      "id": "type:text::TextStyle",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Default",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:text::TextStyle.click",
+      "hash": "8d1ab59ad9fe042f030eb91336c000d1"
+    },
+    {
+      "id": "type:text::TextStyle.hover",
+      "hash": "f0ce3ffa15bd222dd79df0d4d6dffae6"
+    },
+    {
+      "id": "type:wire::published::Screen",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Default",
+        "From<&Screen>",
+        "From<ScreenWithSlots>",
+        "PartialEq"
+      ],
+      "built": "full",
+      "fields_hash": "507ce43340a92b4eeede4a28a86c7947",
+      "fields": [
+        "width",
+        "height",
+        "slots",
+        "inventory_y",
+        "inventory_x",
+        "armor_x",
+        "armor_y",
+        "offhand_x",
+        "offhand_y",
+        "own_labels",
+        "own_background",
+        "recipe_book",
+        "recipe_book_toggle",
+        "unplaced"
+      ],
+      "built_at": "src/mixins/frame.rs:2"
+    },
+    {
+      "id": "type:wire::published::Screen.width",
+      "hash": "c74c9a2c3a1c58662bc73414df37aa42"
+    },
+    {
+      "id": "type:wire::published::ScreenSlot",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Default",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:wire::published::ScreenSlot.position",
+      "hash": "2a83e5bc3c485cb1f3bee3dc5c8540bb"
+    },
+    {
+      "id": "type:wire::published::ScreenSlotOrPosition",
+      "hash": "4ea2ff897957788f427a70b5ebcd6910",
+      "impls": [
+        "Clone",
+        "Debug",
+        "Default",
+        "PartialEq"
+      ],
+      "built": "none"
+    },
+    {
+      "id": "type:wire::published::ScreenSlotOrPosition.0",
+      "hash": "f1855247e7702d43d6544a5844815b98"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+id = "modmenu"
+name = "Mod Menu - (Unofficial)"
+version = "1.0.0"
+description = "Unofficial Horizon port of Mod Menu: a searchable list of your mods, their details, links, updates and settings, in the colours of the Horizon launcher."
+authors = ["Kriby45"]
+credits = "Based on Mod Menu 21.0.3 by Prospector, haykam821, gniftygnome, TerraformersMC and its contributors. Translations from Mod Menu."
+license = "MIT"
+homepage = "https://modrinth.com/mod/modmenu"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+ported_from = { id = "modmenu", version = "21.0.3", license = "MIT", url = "https://modrinth.com/mod/modmenu" }
+
+[native]
+game = "26.4.1"
+horizon = "0342a42bd8279d6d5ba4b06ef6f3271b797f5667"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
+
+[[native.mixin]]
+id = "frame"
+target = "horizon_client::game::options::Game::limit_frame"
+kind = "HEAD"
+helper = "src/mixins/frame.rs"
+bindings = [{ name = "game", ty = "&mut Game<'_>", value = "&mut *self" }]
+
+[[native.mixin]]
+id = "drop"
+target = "horizon_client::game::packs::Game::drop_pack_file"
+kind = "HEAD"
+helper = "src/mixins/drop.rs"
+bindings = [
+    { name = "game", ty = "&mut Game<'_>", value = "&mut *self" },
+    { name = "path", ty = "&::std::path::Path", value = "path" },
+]
+
+[[native.mixin]]
+id = "title_hud_layers_into"
+target = "horizon_client::game::hud::Game::hud_layers_into"
+kind = "MODIFY_EXPRESSION_VALUE"
+selector = "self.settings.mods.installed.len()"
+require = 1
+ordinal = 0
+helper = "src/mixins/title_buttons.rs"
+bindings = [{ name = "_count", ty = "usize", value = "$value" }]
+
+[[native.mixin]]
+id = "title_run_screen_init_post"
+target = "horizon_client::game::native_hooks::Game::run_screen_init_post"
+kind = "MODIFY_EXPRESSION_VALUE"
+selector = "self.settings.mods.installed.len()"
+require = 1
+ordinal = 0
+helper = "src/mixins/title_buttons.rs"
+bindings = [{ name = "_count", ty = "usize", value = "$value" }]
