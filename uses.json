@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "made_for": "0342a42bd8279d6d5ba4b06ef6f3271b797f5667",
+  "made_for": "fbf1ec3bd1fa6b7749fb4e9c66f58f94a2e6c5b6",
   "entries": [
     {
       "id": "assoc:item::item_stack::Component::Value",
@@ -123,6 +123,14 @@
       "hash": "7056908ccefecdffb8f87b2eade9bb0d"
     },
     {
+      "id": "handle:ModRegistry::new",
+      "hash": "13633a8176050be8b73925a6c900615e"
+    },
+    {
+      "id": "handle:ModRegistryEntry::name",
+      "hash": "6e13608c76e72908f099fca64eaa3cad"
+    },
+    {
       "id": "handle:PackageDependency::id",
       "hash": "35caa171f17990e38a2b1596f8993490"
     },
@@ -215,6 +223,10 @@
       "hash": "c5ec2b43a4f2be4040d8e5c6317f1c4b"
     },
     {
+      "id": "handle:Registrar::register",
+      "hash": "d020b9fe8b8ad8ace39dac167cf08c07"
+    },
+    {
       "id": "handle:RegistrationContext::mods",
       "hash": "0018ba4837ba9b393717669f74913057"
     },
@@ -233,6 +245,10 @@
     {
       "id": "handle:SettingSpec::read",
       "hash": "04109ac08f69e0ba8bda5cd33082aa5c"
+    },
+    {
+      "id": "handle:SettingSpec::text",
+      "hash": "f7bb19eca2fc61b91f7efc86264f9143"
     },
     {
       "id": "handle:SettingSpec::toggle",
@@ -321,6 +337,50 @@
     {
       "id": "handle:text::Text::translate",
       "hash": "00c587ab711b7add809c50400f0a10c2"
+    },
+    {
+      "id": "handle:wire::Reader::nested",
+      "hash": "7a252073e71da3c1687b34ea996dc1fb"
+    },
+    {
+      "id": "handle:wire::Reader::new",
+      "hash": "ef4dcffe7e808edcb1317f9911889a81"
+    },
+    {
+      "id": "handle:wire::Reader::rest",
+      "hash": "3e3a6efbf39371fe522fb3f329ae8ac0"
+    },
+    {
+      "id": "handle:wire::Reader::take",
+      "hash": "3a1bf85ecc66e9da391ab4e6de9948e8"
+    },
+    {
+      "id": "handle:wire::Writer::bytes",
+      "hash": "da0e5aa9a00b4b1cb6e39e694fd96e15"
+    },
+    {
+      "id": "handle:wire::Writer::clear",
+      "hash": "cbe07621b05de0c3eef3e71487f7e8df"
+    },
+    {
+      "id": "handle:wire::Writer::error",
+      "hash": "a7702e1da5175d581c64c2d70fac3ab1"
+    },
+    {
+      "id": "handle:wire::Writer::nested",
+      "hash": "3a09c4633cd681071fc024eeb2aec305"
+    },
+    {
+      "id": "handle:wire::Writer::new",
+      "hash": "7b7485d7361aec7fa352079a74284aff"
+    },
+    {
+      "id": "handle:wire::Writer::put",
+      "hash": "390261ef8057df8c04ae81fc2de91f5b"
+    },
+    {
+      "id": "handle:wire::Writer::replace",
+      "hash": "a8d6084928ef5804729bafe20d627de8"
     },
     {
       "id": "hook:client_tick_post",
@@ -706,6 +766,14 @@
       ]
     },
     {
+      "id": "method:wire::Wire::put",
+      "hash": "164ec9911768b95e7b08e0dff8d01e3e"
+    },
+    {
+      "id": "method:wire::Wire::take",
+      "hash": "96f159ad6f5166d08205d23e6f7e86f4"
+    },
+    {
       "id": "part:menu",
       "hash": "ffa293f3e64b4a685d6066e684cf0eeb"
     },
@@ -776,6 +844,14 @@
     {
       "id": "trait:prelude::ScreensClientHost",
       "hash": "61a7d7c2aae004ff03e2ad1c845b864d"
+    },
+    {
+      "id": "trait:wire::Put",
+      "hash": "361df19bba0bcdfdf9262c68ff9fa8f7"
+    },
+    {
+      "id": "trait:wire::Wire",
+      "hash": "45606ceae5557871083f67a73a3a4c87"
     },
     {
       "id": "type:ArmPose",
@@ -1062,6 +1138,16 @@
         "Hash",
         "PartialEq"
       ],
+      "built": "none"
+    },
+    {
+      "id": "type:ModRegistry",
+      "hash": "cfbb31524e5d74f573a27a0983c28ead",
+      "built": "none"
+    },
+    {
+      "id": "type:ModRegistryEntry",
+      "hash": "cfbb31524e5d74f573a27a0983c28ead",
       "built": "none"
     },
     {
@@ -1413,6 +1499,10 @@
       "hash": "7bb3e49d2c116b1a028cd76df931cd0f"
     },
     {
+      "id": "type:SettingKind.TextList",
+      "hash": "442d425d711e1fb5654aec57c4caebb6"
+    },
+    {
       "id": "type:SettingKind.Toggle",
       "hash": "72977344a2de077ceeb23974d4629f42"
     },
@@ -1686,7 +1776,15 @@
         "PartialEq",
         "TryFrom<text::TextForm>"
       ],
-      "built": "none",
+      "built": "full",
+      "fields_hash": "5a141261ba80aa9a6f4e58ab6275f8db",
+      "fields": [
+        "content",
+        "style",
+        "children",
+        "metadata"
+      ],
+      "built_at": "src/menu.rs:1174",
       "paths": [
         "Text"
       ]
@@ -1836,6 +1934,32 @@
     {
       "id": "type:text::TextStyle.hover",
       "hash": "f0ce3ffa15bd222dd79df0d4d6dffae6"
+    },
+    {
+      "id": "type:wire::Reader",
+      "hash": "b85c928b116ba7e2e6348f4381fa8060",
+      "built": "none"
+    },
+    {
+      "id": "type:wire::WireError",
+      "hash": "6fa6b9ef5c0ec4cda16800c710d41145",
+      "impls": [
+        "Clone",
+        "Copy",
+        "Debug",
+        "Display",
+        "Eq",
+        "Error",
+        "PartialEq"
+      ]
+    },
+    {
+      "id": "type:wire::Writer",
+      "hash": "af9ca6ca069faa7a811f2bd91230fdc1",
+      "impls": [
+        "Default"
+      ],
+      "built": "none"
     },
     {
       "id": "type:wire::published::Screen",

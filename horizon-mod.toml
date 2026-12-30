@@ -1,7 +1,7 @@
 id = "modmenu_unofficial"
 namespaces = ["modmenu"]
 name = "Mod Menu - (Unofficial)"
-version = "1.0.0"
+version = "1.0.1"
 description = "Unofficial Horizon port of Mod Menu: a searchable list of your mods, their details, links, updates and settings, in the colours of the Horizon launcher."
 authors = ["Kriby45"]
 credits = "Based on Mod Menu 21.0.3 by Prospector, haykam821, gniftygnome, TerraformersMC and its contributors. Translations from Mod Menu."
@@ -14,7 +14,7 @@ ported_from = { id = "modmenu", version = "21.0.3", license = "MIT", url = "http
 
 [native]
 game = "26.4.1"
-horizon = "0342a42bd8279d6d5ba4b06ef6f3271b797f5667"
+horizon = "fbf1ec3bd1fa6b7749fb4e9c66f58f94a2e6c5b6"
 mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 [[native.mixin]]
