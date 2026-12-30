@@ -161,6 +161,12 @@ fn modmenu_frame(game: &mut Game<'_>) {
                 horizon_client::mod_list::NativeSettingValue::Color(rgb) => {
                     ::modmenu::model::Value::Color(rgb)
                 }
+                horizon_client::mod_list::NativeSettingValue::Text { value, .. } => {
+                    ::modmenu::model::Value::Text(value)
+                }
+                horizon_client::mod_list::NativeSettingValue::TextList { values, .. } => {
+                    ::modmenu::model::Value::Text(values.join(", "))
+                }
             },
         });
         let listings = &game.ui.options.mod_browser.listings;
