@@ -1171,6 +1171,9 @@ fn draw_setting(
             p.text_in(&text, track[0] + track[2] + 5.0, y + 6.0, room - 5.0, SOFT);
             p.zone(track, Action::Slider(index, j, track));
         }
+        Value::Text(text) => {
+            p.text_in(text, control[0], y + 6.0, wide, SOFT);
+        }
         Value::Color(rgb) => {
             p.swatch([x + w - 30.0, y + 3.0, 24.0, 13.0], *rgb);
             p.zone(rect, press);

@@ -62,6 +62,8 @@ pub enum Value {
     Choice { options: Vec<String>, index: usize },
     Range { min: f64, max: f64, step: f64, value: f64 },
     Color(u32),
+    /// Text, one line or several: shown here, typed in the game's own Mods screen.
+    Text(String),
 }
 
 impl Value {
