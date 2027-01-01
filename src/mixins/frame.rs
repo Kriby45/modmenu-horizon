@@ -91,7 +91,7 @@ fn modmenu_frame(game: &mut Game<'_>) {
     if !::modmenu::wants_list() {
         return;
     }
-    let vanilla = ::modmenu::wants_icon("minecraft")
+    let vanilla = (open && ::modmenu::wants_icon("minecraft"))
         .then(|| ::std::fs::read(game.vanilla_root().join("pack.png")).ok())
         .flatten();
     let mods = &game.settings.mods;
@@ -140,6 +140,9 @@ fn modmenu_frame(game: &mut Game<'_>) {
             ..::core::default::Default::default()
         },
     ];
+    // Menu::opened marks the list stale. Keep title counts but defer the
+    // package reads and texture uploads until the icons are actually visible.
+    let package_icons = ::std::cell::OnceCell::new();
     for (index, installed) in mods.installed.iter().enumerate() {
         let info = mods.info.get(&installed.id).cloned().unwrap_or_default();
         let page = installed.native.clone().unwrap_or_default();
@@ -172,17 +175,23 @@ fn modmenu_frame(game: &mut Game<'_>) {
         let listings = &game.ui.options.mod_browser.listings;
         let listing = listings.iter().find(|l| l.id == installed.id && l.has_update());
         // The game lists native mods without their icon: it is read from the package.
-        let png = if !::modmenu::wants_icon(&installed.id) {
+        let png = if !open || !::modmenu::wants_icon(&installed.id) {
             None
         } else if let Some(png) = info.icon.as_deref() {
             Some(png.to_vec())
         } else if ::modmenu::search_package(&installed.id) {
-            let dir = Game::game_dir().join(horizon_client::mod_list::NATIVE_DIR);
-            horizon_mod_package::find(&dir)
-                .iter()
-                .filter_map(|path| horizon_mod_package::Package::read(path).ok())
-                .find(|package| package.manifest.id == installed.id)
-                .and_then(|package| package.icon.map(|icon| icon.bytes().to_vec()))
+            package_icons.get_or_init(|| {
+                let dir = Game::game_dir().join(horizon_client::mod_list::NATIVE_DIR);
+                let mut icons = ::std::collections::BTreeMap::new();
+                for path in horizon_mod_package::find(&dir) {
+                    if let Ok(pkg) = horizon_mod_package::Package::read(&path) {
+                        icons.entry(pkg.manifest.id).or_insert_with(|| {
+                            pkg.icon.map(|icon| icon.bytes().to_vec())
+                        });
+                    }
+                }
+                icons
+            }).get(&installed.id).cloned().flatten()
         } else {
             None
         };
